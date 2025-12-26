@@ -1,0 +1,13 @@
+# Ignorar archivos sensibles y temporales
+config/DB.php
+*.log
+*.tmp
+*.bak
+*.zip
+__MACOSX/
+.vscode/
+node_modules/
+
+# Mantener las imágenes del sistema
+!public/img/
+!geovisor/ 
